@@ -57,8 +57,8 @@ Host: echo                     ← 代理設定裡的 upstream 名稱,不是 app
 需求:Docker。本 repo 附了 [`nginx.conf`](./nginx.conf),內含三組 server(8090 標準全套 / 8091 RFC 7239 / 8092 對照組)。
 
 ```bash
-git clone git@github.com:ChunPingWang/webpage-header-tutorial.git
-cd webpage-header-tutorial
+git clone git@github.com:ChunPingWang/proxy-headers-tutorial.git
+cd proxy-headers-tutorial
 
 docker network create hdr-lab
 # whoami:把收到的請求標頭原樣回顯,是觀察代理行為的完美後端
